@@ -1,74 +1,297 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/Contents 8 0 R /MediaBox [ 0 0 595.28 841.89 ] /Parent 7 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Length 3541
 >>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.137255 0.219608 0.290196 rg
+n
+0 720 595.28 122 re
+f*
+1 1 1 rg
+BT
+/F2 29 Tf
+34.8 TL
+ET
+BT
+1 0 0 1 44 777 Tm
+(CareBrief) Tj
+T*
+ET
+BT
+/F1 12 Tf
+14.4 TL
+ET
+BT
+1 0 0 1 44 751 Tm
+(Bring your questions\056 Leave with a clearer record\056) Tj
+T*
+ET
+0.156863 0.4 0.521569 rg
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 44 687 Tm
+(THE PROBLEM) Tj
+T*
+ET
+q
+1 0 0 1 44 626 cm
+q
+0.137255 0.219608 0.290196 rg
+BT
+1 0 0 1 0 31.8 Tm
+/F1 10.2 Tf
+14 TL
+(People can arrive at an appointment with questions scattered across memory and notes\056 CareBrief explores a) Tj
+T*
+(simple way to prepare an agenda and keep a clear record of questions discussed\056 This is a product hypothesis\073) Tj
+T*
+(no patient research or clinical outcomes are claimed\056) Tj
+T*
+ET
+Q
+Q
+0.156863 0.4 0.521569 rg
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 44 602 Tm
+(THE WORKING PROTOTYPE) Tj
+T*
+ET
+q
+1 0 0 1 44 541 cm
+q
+0.137255 0.219608 0.290196 rg
+BT
+1 0 0 1 0 31.8 Tm
+/F1 10.2 Tf
+14 TL
+(Enter a visit label and date\054 add questions with two priority levels\054 mark questions discussed\054 and record notes\056) Tj
+T*
+(The brief separates pending questions from those marked discussed\054 copies notes exactly\054 and supports text) Tj
+T*
+(download and print\057PDF\056 A fictional administrative example is built in\056) Tj
+T*
+ET
+Q
+Q
+0.156863 0.4 0.521569 rg
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 44 517 Tm
+(IMPLEMENTATION) Tj
+T*
+ET
+q
+1 0 0 1 44 456 cm
+q
+0.137255 0.219608 0.290196 rg
+BT
+1 0 0 1 0 31.8 Tm
+/F1 10.2 Tf
+14 TL
+(A single HTML file contains responsive CSS and JavaScript\056 Questions sort by priority and insertion order\056 All) Tj
+T*
+(entered text is rendered as text\054 not executable HTML\056 State stays only in page memory and clears on reload\056) Tj
+T*
+(The app has no model inference\054 application API calls or account requirement\056) Tj
+T*
+ET
+Q
+Q
+0.156863 0.4 0.521569 rg
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 44 432 Tm
+(SOLO ENTRY AND SCOPE) Tj
+T*
+ET
+q
+1 0 0 1 44 371 cm
+q
+0.137255 0.219608 0.290196 rg
+BT
+1 0 0 1 0 31.8 Tm
+/F1 10.2 Tf
+14 TL
+(A solo entry by Vivaan Kandhari\056 This is a deterministic appointment organizer\056 It does not diagnose\054 interpret) Tj
+T*
+(symptoms\054 recommend treatment or verify appointment outcomes\056 The entrant must review the code and) Tj
+T*
+(demonstrate the prototype\056) Tj
+T*
+ET
+Q
+Q
+0.156863 0.4 0.521569 rg
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 44 347 Tm
+(FEASIBILITY AND NEXT STEPS) Tj
+T*
+ET
+q
+1 0 0 1 44 286 cm
+q
+0.137255 0.219608 0.290196 rg
+BT
+1 0 0 1 0 31.8 Tm
+/F1 10.2 Tf
+14 TL
+(The static app can run locally without dependencies\056 Next steps are user feedback on agenda preparation\054) Tj
+T*
+(accessibility checks and an evaluation of whether explicit user\055controlled persistence is useful\056 No deployment\054) Tj
+T*
+(adoption\054 revenue or clinical validation is claimed\056) Tj
+T*
+ET
+Q
+Q
+0.156863 0.4 0.521569 rg
+BT
+/F2 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 44 262 Tm
+(SUBMISSION MATERIALS) Tj
+T*
+ET
+q
+1 0 0 1 44 201 cm
+q
+0.137255 0.219608 0.290196 rg
+BT
+1 0 0 1 0 31.8 Tm
+/F1 10.2 Tf
+14 TL
+(Project documentation\072 interactive HTML prototype\054 complete code PDF\054 and a narrated) Tj
+T*
+(demonstration with real app interaction captures\056 The video uses a synthesized voice and fictional data\056 Theme) Tj
+T*
+(acceptance remains the organizer\047s decision\056 No clinical validation is claimed\056) Tj
+T*
+ET
+Q
+Q
+0.470588 0.564706 0.631373 rg
+BT
+/F1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 44 29 Tm
+(CareBrief \174 Solo entrant\072 Vivaan Kandhari \174 15 October 2026 \174 1) Tj
+T*
+ET
+
+endstream
 endobj
 5 0 obj
 <<
-/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+/F1 6 0 R
+/F2 7 0 R
 >>
 endobj
 6 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261020113853+08'00') /Creator (anonymous) /Keywords () /ModDate (D:20261020113853+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (CareBrief - Project Description) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Count 1 /Kids [ 4 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1681
+/Author (anonymous)
+/CreationDate (D\07220261020113853\05308\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261020113853\05308\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (CareBrief \055 Project Description)
+/Trapped /False
 >>
-stream
-Gatm;gN)%,&:O:Sls%qtbD=ZeEr%%/9!(Rk'T5PP7gOc!e0I<^TH%S?nN@9&ZBVUUe#A'C>9\XS`OY?`0m.HSiO:@o/lI#e+f75mF@C1&l;9U=EI&8:h6Wp7V^RDJ#G!%;Sp0[\m-RB$X_14\qWIf*).IAJ<mg4*$,YW;M@_V<jICjGHdQdO'_gX)ra(Z2cH[gikg_b'eV2OgoeWFo;>PUNo%C<tLsV2M"RIaZWA1fWqcZ"`:$Ejj.^;kCT`(;^a]p!K7A\Gb/D<`3`VmVlcm@b/q?am+mi<RA+RZm]K#+ZS6$bPgq9A883kj;UI"/H:1`6:3h"qmqpO[Uf)fsH%KqT/sJ`&:ic'>8K78f?qXOT;+nAJ\6b377iWq>\`G@6Mr_L#io7RC;=*#5J-[_],*9&gZEg<i1N>Ep/.*/V_b]Q1UAPRjK3DlBtA_Wm6S<gB'YEUK'k*g,==9P1\67&HNVSPrZZkup0cO$G7[e^DpXWJk17VqnPgX<gaNYPC:/#@Z__N(!qVC+40Y[?mcK6;`]cKeCjU[@_F:+*p#jNo!!42]jF!^G4!t/H%UO^I31Y(E\Y#E='p@d7-4b.2PXB#Ga07eL?>+gB0AGmN7f9D63F?j_CQ2G=mRnGL*O5)IdQ?C.5?o5$][B"u/*7)Yk@Q@%)N;'P_2R6%3[@$;$nn^#7=<)S8=D84lFF2f2/g6`AQto'2_%V9I.NR2_9B,re<Whosu-LhK1,/NFmY(Kge(SOYssHUJ=KKTMM-c9:F_M"LH%f%lOj3K-,8:.OPZG5W'B^&IO14sC6)ENmXYC5V&XfhL^b#3IU+"ml'[mhUf]f'd&m(=MKj8+c&fnpm*nc''2n.3^1`cf(Wm=eM8I3sJ[;[Kraa0sr.:m27KUVbAF&=0hO/\LfJ/Knhe3H-nT,A_nO9CjW5VHVA)[r"q_fj?oc;ER@so<i@\i7'=]J&snb]?<'#0*blb@-g5l%m^NW1.8:gD_gSYhii[JnnpB3Dqhs-L7c=:..ug^he)K3MAa=QdNb<c2^uU5h-m/d2^Z^YB]DW!hf>?hO%[ninf(q_VK-=XhXXNjdk'>r81T_[+;K5pX[&:\W>LC]f>j.WNntn\,i5SS9%.mqmGRR+^AbE&`9XATR>a,RA$f!=Ka5h'DH9dO!"_TqPZ7!OW*bFiH$4ANo]^\^mN_!Zhf6[50GdNiC9W"#\jmdZpB1e)(4C>`hAhlK?T,AF>@nTT7gpSga2_=)<Zu07W,.YZZp6r8!Af!M3Wcl&*0J9Jlb*GBNZ&uJY\"1LS+/_26i=4n=?L"&?0@rhQ\_ohc<Z@1QXe.;<+4^eOgG&6,`0B4C^MpZe-I:ZL8m0AKcXp^uiUNqn;4ZZdF47>pp(D#8$DfHJWiXae]LHM([Aac'p]ESqCeag&ibGc$TNfmq-lq2=7am]LmMsQ[=-0`<!rZheA%uAUd\U@4^E`jXcQu84U!;?CGF43A`C#^DBqOQ8cSWBo$q=Vd1^0.hfgCAS%)dsV(B?EP%iX26^_8.H?e\)#DKM`ao>nV_2._$sq@9A]7a'`:]n$R"7+bP="*%=IYTV;9_bah>m[DBrGfNVnY:QOZ3r+j/pWbhu+lMf"n7b/8TF55?3t9+bAAlfh_=J:!5Q%.*rhdYE,=P[[qdUkio=.RPl-0hn831uia.9o4ki<h0E8:W~>endstream
 endobj
 xref
 0 9
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000520 00000 n 
-0000000588 00000 n 
-0000000872 00000 n 
-0000000931 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000337 00000 n 
+0000003930 00000 n 
+0000003971 00000 n 
+0000004078 00000 n 
+0000004190 00000 n 
 trailer
 <<
-/ID 
-[<a31a27cd645281a4441bf297ae0a0aa1><a31a27cd645281a4441bf297ae0a0aa1>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 6 0 R
-/Root 5 0 R
 /Size 9
+/Root 1 0 R
+/Info 8 0 R
+/ID [ (\243\032\047\315dR\201\244D\033\362\227\256\012\012\241) (\243\032\047\315dR\201\244D\033\362\227\256\012\012\241) ]
 >>
 startxref
-2703
+4505
 %%EOF
